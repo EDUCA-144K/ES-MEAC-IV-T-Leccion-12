@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lección 12 - ¡Dios es fiel! | Guía MEAC Interactiva</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f4f7f9; padding: 20px; position: relative; }
+    h1 { text-align: center; color: #2c3e50; }
+    .versiculo { background-color: #fff; border-left: 5px solid #34495e; padding: 15px; margin-bottom: 20px; font-style: italic; }
+    .boton, .sub-boton, .volver {
+      display: flex; align-items: center; gap: 10px; width: 100%; padding: 15px;
+      margin: 10px 0; font-size: 16px; background-color: #3498db;
+      color: white; border: none; border-radius: 8px; cursor: pointer;
+      text-align: left;
+    }
+    .sub-boton { background-color: #27ae60; }
+    .volver { background-color: #7f8c8d; }
+    .boton:hover, .sub-boton:hover, .volver:hover { opacity: 0.9; }
+    .contenido, .sub-contenido {
+      display: none; padding: 15px; background-color: #ffffff;
+      border: 2px solid #2980b9; border-radius: 8px; margin-bottom: 20px;
+    }
+    .color-dot { width: 14px; height: 14px; border-radius: 50%; display: inline-block; }
+    .dot-yellow { background-color: yellow; }
+    .dot-blue { background-color: navy; }
+    .dot-green { background-color: green; }
+    .dot-red { background-color: red; }
+    ul { margin-top: 10px; }
+    .marca { position: fixed; bottom: 10px; right: 20px; color: #888; font-weight: bold; }
+    .ejemplo { color: #555; font-style: italic; margin-top: 8px; }
+    .desarrollo { margin-top: 6px; color: #333; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Lección 12: ¡Dios es fiel! - Guía Interactiva MEAC</h1>
+  <div class="versiculo">
+    “No faltó ninguna palabra de las buenas que el Señor había hablado a la casa de Israel. Todo se cumplió.”<br>
+    <strong>Josué 21:45</strong>
+  </div>
+
+  <div id="inicio">
+    <button class="boton" onclick="mostrarSeccion('motiva')"><span class="color-dot dot-yellow"></span> MOTIVA – Mueve el corazón</button>
+    <button class="boton" onclick="mostrarSeccion('explora')"><span class="color-dot dot-blue"></span> EXPLORA – Escudriña la Palabra</button>
+    <button class="boton" onclick="mostrarSeccion('aplica')"><span class="color-dot dot-green"></span> APLICA – Analiza tu comunión con Dios</button>
+    <button class="boton" onclick="mostrarSeccion('crea')"><span class="color-dot dot-red"></span> CREA – Comparte y testifica</button>
+  </div>
+
+  <div id="motiva" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('motiva1')">❓ Pregunta inicial</button>
+    <button class="sub-boton" onclick="mostrarDetalle('motiva2')">🤝 Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="motiva1" class="sub-contenido">
+    <p><strong>Pregunta:</strong> ¿Cuándo fue la última vez que sentiste que Dios cumplió una promesa en tu vida?</p>
+    <p class="ejemplo">Ejemplo 1: "Cuando oré por un empleo y llegó en el momento justo."</p>
+    <p class="ejemplo">Ejemplo 2: "Durante una enfermedad, Dios me sostuvo con paz inexplicable."</p>
+  </div>
+  <div id="motiva2" class="sub-contenido">
+    <p><strong>Actividad:</strong> En ronda, cada miembro dirá una palabra que describa una cualidad de Dios que haya experimentado en su vida. Luego unir todas las palabras en una oración de gratitud.</p>
+    <p class="ejemplo">Ejemplo 1: "Fiel, protector, proveedor, sanador..."</p>
+    <p class="ejemplo">Ejemplo 2: "Compasivo, constante, justo, misericordioso..."</p>
+  </div>
+
+  <div id="explora" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('explora1')">📖 Textos clave</button>
+    <button class="sub-boton" onclick="mostrarDetalle('explora2')">💬 Preguntas de estudio</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="explora1" class="sub-contenido">
+    <p>
+      Josué 21:43–45<br>
+      <span class="desarrollo">Dios cumplió cada promesa que hizo a Israel, sin fallar en ninguna palabra.</span><br>
+      2 Timoteo 2:11–13<br>
+      <span class="desarrollo">Aunque seamos infieles, Dios permanece fiel porque no puede negarse a sí mismo.</span><br>
+      Josué 23<br>
+      <span class="desarrollo">Josué exhorta a obedecer al Señor, recordando que el éxito depende de la fidelidad.</span><br>
+      Apocalipsis 14:10, 19<br>
+      <span class="desarrollo">Dios juzga con justicia, y su ira es parte de su amor santo.</span><br>
+      Deuteronomio 6:5<br>
+      <span class="desarrollo">El mandamiento de amar a Dios con todo nuestro ser como base del pacto.</span>
+    </p>
+  </div>
+  <div id="explora2" class="sub-contenido">
+    <ul>
+      <li>¿Por qué es importante confiar en la fidelidad de Dios incluso en tiempos difíciles?</li>
+      <p class="ejemplo">Ejemplo 1: "Porque Él ha demostrado cumplir todo lo que promete."</p>
+      <p class="ejemplo">Ejemplo 2: "Nos da seguridad y esperanza incluso cuando todo parece incierto."</p>
+      <li>¿Qué significa para ti que Dios no puede negarse a sí mismo?</li>
+      <p class="ejemplo">Ejemplo 1: "Su carácter fiel es la base de nuestra salvación."</p>
+      <p class="ejemplo">Ejemplo 2: "Su amor no cambia, aunque nosotros sí cambiemos."</p>
+    </ul>
+  </div>
+
+  <div id="aplica" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('aplica1')">🧠 Reflexión personal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('aplica2')">✨ Oración en grupo</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="aplica1" class="sub-contenido">
+    <p><strong>Reflexión:</strong> ¿Qué promesas de Dios te han sostenido en momentos difíciles?</p>
+    <p class="ejemplo">Ejemplo 1: "La promesa de paz que sobrepasa todo entendimiento."</p>
+    <p class="ejemplo">Ejemplo 2: "La seguridad de que nada me separará de su amor."</p>
+  </div>
+  <div id="aplica2" class="sub-contenido">
+    <p><strong>Oración:</strong> El grupo agradece a Dios por su fidelidad constante, compartiendo brevemente una promesa que cada uno ha visto cumplida en su vida.</p>
+  </div>
+
+  <div id="crea" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('crea1')">📌 Desafío semanal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('crea2')">✍️ Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="crea1" class="sub-contenido">
+    <p><strong>Desafío:</strong> Durante la semana, identifica una promesa bíblica y escríbela en un lugar visible. Recuerda a diario que Dios es fiel.</p>
+    <p class="ejemplo">Ejemplo 1: "Escribí 'Yo estoy con ustedes todos los días' en mi espejo."</p>
+    <p class="ejemplo">Ejemplo 2: "Pegué Filipenses 4:13 en mi Biblia de estudio personal."</p>
+  </div>
+  <div id="crea2" class="sub-contenido">
+    <p><strong>Actividad:</strong> Cada persona expresa en una palabra lo que representa para ellos la fidelidad de Dios, y se forma un acróstico grupal con esas palabras. El maestro puede ayudar a construir una oración o testimonio con ellas.</p>
+    <p class="ejemplo">Ejemplo 1: "Seguridad, Esperanza, Consuelo, Dirección, Amor."</p>
+    <p class="ejemplo">Ejemplo 2: "Firmeza, Lealtad, Protección, Gracia, Paz."</p>
+  </div>
+
+  <div class="marca">Educa144k</div>
+  <script>
+    function mostrarSeccion(id) {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'none';
+      document.getElementById(id).style.display = 'block';
+    }
+    function mostrarDetalle(id) {
+      document.querySelectorAll('.sub-contenido').forEach(el => el.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+    function volverInicio() {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'block';
+    }
+    function ocultarTodo() {
+      document.querySelectorAll('.contenido, .sub-contenido').forEach(el => el.style.display = 'none');
+    }
+  </script>
+</body>
+</html>
